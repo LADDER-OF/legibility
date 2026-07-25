@@ -1,0 +1,12 @@
+{
+  "spec_version": "ladder-of.ladder.v0.2.0",
+  "ladder": "legibility",
+  "axis": "how independently an uninformed stranger can both LOCATE and UNDERSTAND the thing",
+  "falsification": "Refuted if you can exhibit two artifacts that order DIFFERENTLY on 'can a stranger find it' vs 'can a stranger understand it once found' — that would prove legibility is two axes (findability x comprehensibility) wearing one name, and this ladder must split. Also refuted if a higher-rung artifact is measurably harder for an uninformed stranger to locate-and-grok than a lower-rung one.",
+  "rungs": [
+    { "index": 0, "name": "ephemeral", "place": "a live chat/context only", "mechanism": "cannot be located again by anyone once the context ends", "promote_when": "written somewhere persistent" },
+    { "index": 1, "name": "placed", "place": "a file at a path", "mechanism": "locatable IF you already know the path", "promote_when": "registered in a discoverable index" },
+    { "index": 2, "name": "indexed", "place": "an entry in a registry/index", "mechanism": "locatable WITHOUT prior knowledge of the path", "promote_when": "given a README a stranger can read" },
+    { "index": 3, "name": "documented", "place": "a self-explaining README/spec", "mechanism": "an uninformed stranger can both find it and understand what it is and how to use it", "promote_when": "n/a (top of this axis)" }
+  ]
+}
